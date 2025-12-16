@@ -1,0 +1,139 @@
+.nav{
+    display: flex;
+    background-color:darkblue;
+    align-items: center;
+     justify-content: space-around;
+     padding: 20px;
+     border-radius: 20px;
+     
+
+    
+}
+
+
+body{
+    background-color: rgb(247, 247, 253);
+    color: rgb(0, 0, 0);
+    
+    
+}
+a{
+   
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+   
+}
+a:hover{
+    color: rgb(0, 0, 0);
+    background-color: rgb(138, 194, 231,0.5);
+    padding: 10px;
+    border-radius: 5px;
+}
+.logo img{
+    height: 50px;
+    width: 50px;
+}
+.header{
+    background-image: url(../image/copypic\ 3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 250px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    margin-top: -1px;
+    font-size: 40px;
+}
+#jan{
+    text-align: center;
+}
+.main{
+    text-align: center;
+}
+.para{
+    margin: 20px;
+    text-align: justify;
+    font-size: 20px;
+    line-height: 3rem;
+    
+
+
+}
+.pic img{
+   display: block;
+   margin: 0 auto;
+   max-width: 100%;
+   height: auto;
+    
+}
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+
+}
+#Address{
+    text-align: center;
+    margin: 50px;
+}
+.Box{
+    
+   width: 300px;
+   background-color: rgb(255, 255, 255);
+   border: 2px solid #333;
+   padding: 20px;
+   margin: 50px auto;
+   text-align: center;
+   border-radius: 15px;
+   color: black;
+   
+
+}
+.cont{
+   
+    display: flex;
+     text-align: center;
+    margin: 70px;
+    justify-content: space-around;
+}
+
+
+
+
+
+.imgbox{
+     width: 400px;
+   background-color: rgb(185, 185, 180);
+   border: 2px solid #000000;
+   padding: 30px;
+   margin: 50px auto;
+   border-radius: 15px;
+   
+}
+
+
+.footer{
+    height: 50px;
+    width: 100%;
+    align-items: center;
+    background-color: black;
+    text-align: center;
+    color: white;
+}
+ .social-icons a {
+    font-size: 30px;
+    margin: 10px;
+    color: #000000;
+    text-decoration: none;
+    
+  }
+
+  .social-icons a:hover {
+    padding: 3px;
+    background-color: rgb(103, 103, 221,0.3);
+    
+  }
+
+  
